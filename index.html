@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jogo da Forca sobre Redes e Comunicação de Dados">
+  <title>Forca das Redes | UFCD 6127</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="top">
+      <div><p class="eyebrow">UFCD 6127 · REDES — COMUNICAÇÃO DE DADOS</p><h1>🎮 Forca das Redes</h1></div>
+      <div class="score-box"><span>PONTUAÇÃO</span><strong id="score">0 ⭐</strong></div>
+    </header>
+
+    <div class="progress-track"><div id="progress"></div></div>
+    <div class="round-info"><span id="round">Ronda 1 de 15</span><span id="wins">🏆 0 acertos</span></div>
+
+    <section class="panel drawing-panel">
+      <h2>😎 Salva o boneco!</h2>
+      <svg class="hangman" viewBox="0 0 160 160" role="img" aria-label="Desenho da forca">
+        <g class="scaffold"><line x1="20" y1="145" x2="135" y2="145"/><line x1="48" y1="145" x2="48" y2="15"/><line x1="48" y1="15" x2="112" y2="15"/><line x1="112" y1="15" x2="112" y2="35"/><line x1="20" y1="145" x2="48" y2="125"/></g>
+        <g id="bodyparts"><circle class="part" cx="112" cy="49" r="14"/><line class="part" x1="112" y1="63" x2="112" y2="105"/><line class="part" x1="112" y1="75" x2="91" y2="91"/><line class="part" x1="112" y1="75" x2="133" y2="91"/><line class="part" x1="112" y1="105" x2="94" y2="128"/><line class="part" x1="112" y1="105" x2="130" y2="128"/></g>
+      </svg>
+      <p id="lives" class="lives">❤️❤️❤️❤️❤️❤️</p>
+    </section>
+
+    <section class="panel puzzle">
+      <p class="section-label">💡 PISTA</p>
+      <p id="clue" class="clue">A carregar as palavras...</p>
+      <div id="word" class="word" aria-live="polite">_ _ _ _</div>
+      <p id="feedback" class="feedback" aria-live="polite">Escolhe uma letra para começar! 🍀</p>
+      <div id="keyboard" class="keyboard" aria-label="Teclado de letras"></div>
+    </section>
+
+    <section id="result" class="panel result hidden" aria-live="polite">
+      <h2 id="result-title"></h2>
+      <p id="explanation"></p>
+      <button id="next" class="primary">Próxima ronda ➜</button>
+    </section>
+
+    <footer class="controls">
+      <button id="sound" class="secondary">🔊 Som ligado</button>
+      <button id="restart" class="secondary">↻ Recomeçar</button>
+    </footer>
+    <p class="instructions">10 pontos por palavra descoberta · 6 erros permitidos por ronda.</p>
+  </main>
+</body>
+</html>

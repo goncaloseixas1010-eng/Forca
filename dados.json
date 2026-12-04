@@ -1,0 +1,77 @@
+[
+  {
+    "palavra": "ATENUACAO",
+    "pista": "Perda de potência do sinal durante a propagação.",
+    "explicacao": "A atenuação é a perda de potência do sinal durante a propagação."
+  },
+  {
+    "palavra": "SIMPLEX",
+    "pista": "Comunicação num único sentido.",
+    "explicacao": "No modo simplex, a comunicação funciona apenas num sentido."
+  },
+  {
+    "palavra": "HALFDUPLEX",
+    "pista": "Comunicação nos dois sentidos, mas não ao mesmo tempo.",
+    "explicacao": "No half-duplex, os equipamentos transmitem alternadamente nos dois sentidos."
+  },
+  {
+    "palavra": "FULLDUPLEX",
+    "pista": "Comunicação nos dois sentidos ao mesmo tempo.",
+    "explicacao": "No full-duplex, os dados podem circular simultaneamente nos dois sentidos."
+  },
+  {
+    "palavra": "MULTIPLEXACAO",
+    "pista": "Técnica que permite partilhar um canal entre vários sinais.",
+    "explicacao": "A multiplexação permite combinar vários sinais para transmissão através de um canal."
+  },
+  {
+    "palavra": "FREQUENCIA",
+    "pista": "Número de ciclos de uma onda por segundo.",
+    "explicacao": "A frequência é medida em hertz (Hz)."
+  },
+  {
+    "palavra": "AMPLITUDE",
+    "pista": "Valor máximo da variação de um sinal em relação à referência.",
+    "explicacao": "A amplitude está relacionada com a intensidade do sinal."
+  },
+  {
+    "palavra": "MODULACAO",
+    "pista": "Processo de alteração de uma característica da onda portadora.",
+    "explicacao": "A modulação pode alterar a amplitude, a frequência ou a fase da portadora."
+  },
+  {
+    "palavra": "CODIFICACAO",
+    "pista": "Representação da informação através de códigos.",
+    "explicacao": "A codificação representa a informação através de símbolos ou códigos adequados à transmissão."
+  },
+  {
+    "palavra": "DISTORCAO",
+    "pista": "Alteração da forma do sinal durante a transmissão.",
+    "explicacao": "A distorção altera a forma do sinal recebido em relação ao sinal original."
+  },
+  {
+    "palavra": "INTERFERENCIA",
+    "pista": "Perturbação causada pela influência de outros sinais.",
+    "explicacao": "A interferência pode prejudicar a qualidade da comunicação."
+  },
+  {
+    "palavra": "TRAMA",
+    "pista": "Unidade de dados utilizada na comunicação numa rede.",
+    "explicacao": "Uma trama organiza os dados e a informação de controlo para transmissão."
+  },
+  {
+    "palavra": "TAXA",
+    "pista": "Quantidade de dados transmitidos por unidade de tempo.",
+    "explicacao": "A taxa de transferência indica a quantidade de informação transmitida num intervalo de tempo."
+  },
+  {
+    "palavra": "TDM",
+    "pista": "Multiplexação por divisão de tempo.",
+    "explicacao": "No TDM, cada fonte utiliza o canal em intervalos de tempo diferentes."
+  },
+  {
+    "palavra": "FDM",
+    "pista": "Multiplexação por divisão de frequência.",
+    "explicacao": "No FDM, os sinais são transmitidos em bandas de frequência diferentes."
+  }
+]
